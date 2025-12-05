@@ -1,0 +1,162 @@
+/* Estilos Gerais */
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #fce4ec; /* Rosa muito claro */
+    color: #333;
+    margin: 20px;
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 40px; /* Mais padding */
+    background-color: #ffffff;
+    border-radius: 15px; /* Bordas mais suaves */
+    box-shadow: 0 8px 25px rgba(224, 100, 120, 0.2); /* Sombra rosa sutil */
+    border: 1px solid #ffccd9; /* Borda rosa mais suave */
+}
+
+h1 {
+    text-align: center;
+    color: #880e4f; /* Tom de rosa/roxo escuro */
+    margin-bottom: 30px;
+    border-bottom: 3px dashed #ff80ab; /* Linha tracejada rosa forte */
+    padding-bottom: 15px;
+    font-size: 2.2em;
+    letter-spacing: 1px;
+}
+
+/* Área de Input */
+.input-area {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+#itemInput {
+    flex-grow: 1;
+    padding: 12px;
+    border: 1px solid #ffccd9; /* Borda rosa claro */
+    border-radius: 20px; /* Bordas mais arredondadas (estilo "pill") */
+    font-size: 16px;
+    transition: border-color 0.3s, box-shadow 0.3s;
+    background-color: #fffafc; /* Fundo levemente rosa */
+}
+
+#itemInput:focus {
+    border-color: #ff80ab; /* Borda rosa forte no foco */
+    outline: none;
+    box-shadow: 0 0 8px rgba(255, 128, 171, 0.5); /* Sombra rosa suave */
+}
+
+/* Estilo da Lista */
+.fancy-list {
+    list-style: none;
+    padding: 0;
+}
+
+.list-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 25px;
+    margin-bottom: 12px;
+    background-color: #fff9f9; /* Fundo do item quase branco */
+    border-left: 6px solid #ff80ab; /* Borda esquerda rosa forte */
+    border-radius: 10px;
+    transition: all 0.4s ease-in-out;
+    font-size: 17px;
+    font-weight: 500;
+}
+
+.list-item:hover {
+    background-color: #fff0f5; /* Hover rosa ainda mais sutil */
+    box-shadow: 0 4px 10px rgba(255, 128, 171, 0.15);
+    transform: translateY(-2px); /* Efeito de leve flutuação */
+}
+
+.item-text {
+    flex-grow: 1;
+    padding-right: 15px;
+}
+
+.actions {
+    display: flex;
+    gap: 8px;
+}
+
+/* Estilos de Botões */
+.btn {
+    padding: 10px 15px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: background-color 0.3s, transform 0.1s, box-shadow 0.3s;
+    font-size: 14px;
+    display: flex;
+    align-items: center;
+    gap: 5px;
+}
+
+.btn:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.btn:active {
+    transform: translateY(0);
+}
+
+/* Botão Adicionar */
+.btn-add {
+    background-color: #4db6ac; /* Verde água suave */
+    color: white;
+}
+
+.btn-add:hover {
+    background-color: #26a69a;
+}
+
+/* Botão Editar (Ícone de Lápis) */
+.btn-edit-icon {
+    background-color: #ff80ab; /* Rosa forte */
+    color: white;
+    padding: 10px;
+    width: 40px;
+    justify-content: center;
+}
+
+.btn-edit-icon:hover {
+    background-color: #e91e63;
+}
+
+/* Botão Excluir */
+.btn-delete {
+    background-color: #ef5350; /* Vermelho mais suave */
+    color: white;
+}
+
+.btn-delete:hover {
+    background-color: #d32f2f;
+}
+
+/* Estilo para o campo de input de edição */
+.edit-input {
+    flex-grow: 1;
+    padding: 12px;
+    border: 1px solid #ff80ab; /* Borda rosa forte para indicar edição */
+    border-radius: 8px;
+    font-size: 16px;
+    margin-right: 15px;
+}
+
+/* Estilo para o botão salvar após a edição */
+.btn-save {
+    background-color: #64b5f6; /* Azul claro para contraste funcional */
+    color: white;
+}
+
+.btn-save:hover {
+    background-color: #42a5f5;
+}

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lista Interativa Estilizada</title>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Minha Lista de Tarefas Estilizada</h1>
+        <div class="input-area">
+            <input type="text" id="itemInput" placeholder="Digite um novo item...">
+            <button id="addButton" class="btn btn-add"><i class="fas fa-plus"></i> Adicionar</button>
+        </div>
+
+        <ul id="itemList" class="fancy-list">
+            <li class="list-item">
+                <span class="item-text">Agendar reunião com a equipe de marketing</span>
+                <div class="actions">
+                    <button class="btn btn-icon btn-edit-icon"><i class="fas fa-pencil-alt"></i></button>
+                    <button class="btn btn-delete"><i class="fas fa-trash-alt"></i> Excluir</button>
+                </div>
+            </li>
+            <li class="list-item">
+                <span class="item-text">Finalizar relatório de vendas de novembro</span>
+                <div class="actions">
+                    <button class="btn btn-icon btn-edit-icon"><i class="fas fa-pencil-alt"></i></button>
+                    <button class="btn btn-delete"><i class="fas fa-trash-alt"></i> Excluir</button>
+                </div>
+            </li>
+        </ul>
+    </div>
+
+    <script src="script.js" type="module"></script>
+</body>
+</html>
